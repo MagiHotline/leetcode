@@ -8,9 +8,9 @@ For the solutions of these problems I mostly use _C_ and _C++_.a
 <!-- STATS:START -->
 ### Progress Summary
 
-- **Total Solved:** `18`
+- **Total Solved:** `19`
 - **Easy:** `7`
-- **Medium:** `11`
+- **Medium:** `12`
 - **Hard:** `0`
 
 <!-- STATS:END -->
@@ -28,6 +28,7 @@ For the solutions of these problems I mostly use _C_ and _C++_.a
 <!-- TABLE:START -->
 | # | Title | Solution | Difficulty | Date |
 |---|---|---|---|---|
+| `0003` | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | [C++](solutions/0003-longest-substring-without-repeating-characters/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `8/12/2026` |
 | `0322` | [Coin Change](https://leetcode.com/problems/coin-change/) | [C++](solutions/0322-coin-change/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `8/12/2026` |
 | `0416` | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | [C++](solutions/0416-partition-equal-subset-sum/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `8/12/2026` |
 | `1049` | [Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii/) | [C++](solutions/1049-last-stone-weight-ii/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `8/12/2026` |
