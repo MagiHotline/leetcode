@@ -8,9 +8,9 @@ For the solutions of these problems I mostly use _C_ and _C++_.a
 <!-- STATS:START -->
 ### Progress Summary
 
-- **Total Solved:** `16`
+- **Total Solved:** `17`
 - **Easy:** `7`
-- **Medium:** `9`
+- **Medium:** `10`
 - **Hard:** `0`
 
 <!-- STATS:END -->
@@ -29,6 +29,7 @@ For the solutions of these problems I mostly use _C_ and _C++_.a
 | # | Title | Solution | Difficulty | Date |
 |---|---|---|---|---|
 | `0416` | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | [C++](solutions/0416-partition-equal-subset-sum/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `8/12/2026` |
+| `1049` | [Last Stone Weight II](https://leetcode.com/problems/last-stone-weight-ii/) | [C++](solutions/1049-last-stone-weight-ii/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `8/12/2026` |
 | `0347` | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | [C++](solutions/0347-top-k-frequent-elements/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `27/08/2026` |
 | `0007` | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | [C++](solutions/0007-reverse-integer/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `23/08/2026` |
 | `0049` | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | [C++](solutions/0049-group-anagrams/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `23/08/2026` |
