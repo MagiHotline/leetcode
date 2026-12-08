@@ -8,9 +8,9 @@ For the solutions of these problems I mostly use _C_ and _C++_.a
 <!-- STATS:START -->
 ### Progress Summary
 
-- **Total Solved:** `15`
+- **Total Solved:** `16`
 - **Easy:** `7`
-- **Medium:** `8`
+- **Medium:** `9`
 - **Hard:** `0`
 
 <!-- STATS:END -->
@@ -28,6 +28,7 @@ For the solutions of these problems I mostly use _C_ and _C++_.a
 <!-- TABLE:START -->
 | # | Title | Solution | Difficulty | Date |
 |---|---|---|---|---|
+| `0416` | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | [C++](solutions/0416-partition-equal-subset-sum/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `8/12/2026` |
 | `0347` | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | [C++](solutions/0347-top-k-frequent-elements/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `27/08/2026` |
 | `0007` | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | [C++](solutions/0007-reverse-integer/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `23/08/2026` |
 | `0049` | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | [C++](solutions/0049-group-anagrams/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `23/08/2026` |
@@ -37,7 +38,7 @@ For the solutions of these problems I mostly use _C_ and _C++_.a
 | `0121` | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | [C++](solutions/0121-best-time-to-buy-and-sell-stock/solution.cpp) | ![Easy](https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=flat-square) | `20/08/2026` |
 | `0019` | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | [C](solutions/0019-remove-nth-node-from-end-of-list/solution.c) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `X/X/2024` |
 | `0026` | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | [C](solutions/0026-remove-duplicates-from-sorted-array/solution.c) | ![Easy](https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=flat-square) | `X/X/2024` |
-| `0055` | [Jump Game](https://leetcode.com/problems/jump-game/) | [C](solutions/0055-jump-game/solution.c) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `X/X/2024` |
+| `0055` | [Jump Game](https://leetcode.com/problems/jump-game/) | [C++](solutions/0055-jump-game/solution.cpp) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `X/X/2024` |
 | `0122` | [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/) | [C](solutions/0122-best-time-to-buy-and-sell-stock-ii/solution.c) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `X/X/2024` |
 | `0136` | [Single Number](https://leetcode.com/problems/single-number/) | [C](solutions/0136-single-number/solution.c) | ![Easy](https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=flat-square) | `X/X/2024` |
 | `0189` | [Rotate Array](https://leetcode.com/problems/rotate-array/) | [C](solutions/0189-rotate-array/solution.c) | ![Medium](https://img.shields.io/badge/Difficulty-Medium-orange?style=flat-square) | `X/X/2024` |
